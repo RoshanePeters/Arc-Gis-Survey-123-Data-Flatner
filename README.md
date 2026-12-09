@@ -219,3 +219,6 @@ xlsx_out <- file.path(output_dir, paste0("STA_Outflow_Prelim_with_Flow_", stamp,
 saveWorkbook(wb, xlsx_out, overwrite = TRUE)
 message("Saved: ", xlsx_out)
 
+
+<img width="2526" height="1314" alt="{B7B267A6-1CB2-488D-B873-DE72B0170392}" src="https://github.com/user-attachments/assets/afd48d35-9218-4189-943c-f8fab129ebb0" />
+
