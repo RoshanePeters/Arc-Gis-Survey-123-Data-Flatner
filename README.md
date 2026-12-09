@@ -15,6 +15,7 @@
 #   - Drop the WQ pull and the Insights flow export(s) into input_dir
 #   - Source this script
 # =============================================================================
+<img width="1914" height="1031" alt="{DCEB2B69-C19F-4848-9C32-40BD5FD9D88A}" src="https://github.com/user-attachments/assets/44fa2606-ff18-470f-8cd1-a51437d3f56d" />
 
 # ---- Settings ---------------------------------------------------------------
 input_dir  <- "User_folder"
@@ -220,5 +221,5 @@ saveWorkbook(wb, xlsx_out, overwrite = TRUE)
 message("Saved: ", xlsx_out)
 
 
-<img width="2526" height="1314" alt="{B7B267A6-1CB2-488D-B873-DE72B0170392}" src="https://github.com/user-attachments/assets/afd48d35-9218-4189-943c-f8fab129ebb0" />
+
 
