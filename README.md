@@ -17,7 +17,7 @@
 # =============================================================================
 
 # ---- Settings ---------------------------------------------------------------
-input_dir  <- "//whqhome01p/home$/ropeters/docs/STA Outflow R Data"
+input_dir  <- "User_folder"
 output_dir <- input_dir
 days_back  <- 30                                           # flow window
 
